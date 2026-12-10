@@ -1,21 +1,9 @@
 [gd_scene format=4 uid="uid://mcmaw705brp1"]
 
 [ext_resource type="Texture2D" uid="uid://bjluul34tg10l" path="res://assets/09_Tiles/wall_stone_brick.png" id="1_88gup"]
-[ext_resource type="Texture2D" uid="uid://bmupbp0j4fwki" path="res://assets/03_Lighting/torch.png" id="2_4o3f6"]
-[ext_resource type="Texture2D" uid="uid://bo7endsqrh02j" path="res://assets/08_Doors_Banners/banner_1.png" id="3_v5vuv"]
-[ext_resource type="Texture2D" uid="uid://cgy41xybsd7dd" path="res://assets/03_Lighting/candle_cream_anim.png" id="4_i0wn2"]
 [ext_resource type="Texture2D" uid="uid://n15dhr4kta0r" path="res://assets/01_Furniture/table_oak.png" id="4_v5vuv"]
-[ext_resource type="Texture2D" uid="uid://cjo2g8dejk8o8" path="res://assets/03_Lighting/candle_cream.png" id="5_ka7wq"]
-[ext_resource type="Texture2D" uid="uid://d0ei4n17s5udc" path="res://assets/08_Doors_Banners/door_1.png" id="6_x5k2b"]
 [ext_resource type="Texture2D" uid="uid://bkqtw5lyopa5y" path="res://assets/04_Weapons_Armor/armor_steel_sword.png" id="7_8cv3p"]
-[ext_resource type="Texture2D" uid="uid://m23dpkf7fv61" path="res://assets/02_Containers/chest_wood.png" id="8_01y1d"]
-[ext_resource type="Texture2D" uid="uid://npfec11ycjhr" path="res://assets/02_Containers/barrel_1.png" id="9_42v8c"]
-[ext_resource type="Texture2D" uid="uid://bba2xtaeeqh35" path="res://assets/06_Potions_Books/potion_round_red.png" id="10_mb7s7"]
-[ext_resource type="Texture2D" uid="uid://buvb5esiwrhuu" path="res://assets/04_Weapons_Armor/sword_steel.png" id="11_xorjj"]
-[ext_resource type="Texture2D" uid="uid://cc7isiq7tam23" path="res://assets/05_Treasure/key_gold.png" id="12_xwbdb"]
 [ext_resource type="Texture2D" uid="uid://dkpkrmgijhr4" path="res://assets/05_Treasure/coin_spin_anim.png" id="13_6tcb1"]
-[ext_resource type="Texture2D" uid="uid://bmp75x8uitlgr" path="res://assets/06_Potions_Books/scroll_open_cream.png" id="14_0f4jx"]
-[ext_resource type="Texture2D" uid="uid://dl07a4pnowo64" path="res://assets/04_Weapons_Armor/shield_1.png" id="15_0f4jx"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bisa2"]
 texture = ExtResource("1_88gup")
@@ -70,85 +58,16 @@ tile_set = SubResource("TileSet_qxaqh")
 
 [node name="decoration" type="Node2D" parent="." unique_id=1109837103]
 
-[node name="Barrel1" type="Sprite2D" parent="decoration" unique_id=1764225087]
-position = Vector2(693, 699)
-scale = Vector2(2, 2)
-texture = ExtResource("9_42v8c")
-
-[node name="CandleCream" type="Sprite2D" parent="decoration" unique_id=1136317576]
-position = Vector2(188, 673)
-scale = Vector2(3, 3)
-texture = ExtResource("5_ka7wq")
-
-[node name="Torch" type="Sprite2D" parent="decoration" unique_id=830521026]
-position = Vector2(165.00002, 545)
-scale = Vector2(1.15625, 1.15625)
-texture = ExtResource("2_4o3f6")
-
-[node name="Banner1" type="Sprite2D" parent="decoration" unique_id=610770995]
-position = Vector2(231, 598)
-scale = Vector2(3, 2.714)
-texture = ExtResource("3_v5vuv")
-
-[node name="CandleCreamAnim" type="Sprite2D" parent="decoration" unique_id=682134218]
-position = Vector2(832, 536)
-texture = ExtResource("4_i0wn2")
-
 [node name="TableOak" type="Sprite2D" parent="decoration" unique_id=89887066]
 position = Vector2(188, 727)
 scale = Vector2(3, 3)
 texture = ExtResource("4_v5vuv")
-
-[node name="Door1" type="Sprite2D" parent="decoration" unique_id=1945354933]
-position = Vector2(461, 659)
-scale = Vector2(4, 4)
-texture = ExtResource("6_x5k2b")
 
 [node name="ArmorSteelSword" type="Sprite2D" parent="decoration" unique_id=2093758360]
 position = Vector2(588, 664)
 scale = Vector2(2, 2)
 texture = ExtResource("7_8cv3p")
 
-[node name="ChestWood" type="Sprite2D" parent="decoration" unique_id=1750097569]
-position = Vector2(333, 696)
-scale = Vector2(2, 2)
-texture = ExtResource("8_01y1d")
-
-[node name="Shield1" type="Sprite2D" parent="decoration" unique_id=755423984]
-position = Vector2(834, 648)
-scale = Vector2(2, 2)
-texture = ExtResource("15_0f4jx")
-
-[node name="Torch2" type="Sprite2D" parent="decoration" unique_id=1912646634]
-position = Vector2(600, 547)
-scale = Vector2(1.3125, 1.3125)
-texture = ExtResource("2_4o3f6")
-
-[node name="PotionRoundRed" type="Sprite2D" parent="decoration" unique_id=231622955]
-position = Vector2(693, 666)
-scale = Vector2(1.5, 1.5)
-texture = ExtResource("10_mb7s7")
-
-[node name="SwordSteel" type="Sprite2D" parent="decoration" unique_id=1137061441]
-position = Vector2(827.9999, 652.99994)
-rotation = 0.6981317
-scale = Vector2(1.9999999, 1.9999999)
-texture = ExtResource("11_xorjj")
-
-[node name="SwordSteel2" type="Sprite2D" parent="decoration" unique_id=1070948414]
-position = Vector2(838, 652)
-rotation = -0.7033677
-scale = Vector2(2, 2)
-texture = ExtResource("11_xorjj")
-
-[node name="KeyGold" type="Sprite2D" parent="decoration" unique_id=1635035258]
-position = Vector2(333, 714)
-texture = ExtResource("12_xwbdb")
-
 [node name="CoinSpinAnim" type="Sprite2D" parent="decoration" unique_id=1266093079]
 position = Vector2(697, 724)
 texture = ExtResource("13_6tcb1")
-
-[node name="ScrollOpenCream" type="Sprite2D" parent="decoration" unique_id=68522712]
-position = Vector2(456, 662)
-texture = ExtResource("14_0f4jx")

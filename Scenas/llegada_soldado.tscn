@@ -3,12 +3,14 @@
 [ext_resource type="Script" uid="uid://bf2hd4nlppsst" path="res://Scripts/llegada_soldado.gd" id="1_q2o63"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_q2o63"]
+size = Vector2(97, 24)
 
 [node name="Llegada_soldado" type="Area2D" unique_id=1951657189]
 script = ExtResource("1_q2o63")
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=180208696]
+position = Vector2(2.0000012, 38.5)
 rotation = -1.5707964
 shape = SubResource("RectangleShape2D_q2o63")
 

@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://b3grlum73wheu"]
+
+[ext_resource type="Texture2D" uid="uid://djvq6ye7axkna" path="res://assets/Icons/tablero_text.png" id="1_cmxud"]
+[ext_resource type="Script" uid="uid://csbh2w0hjt8ht" path="res://Scripts/intro.gd" id="1_xvmy6"]
+[ext_resource type="FontFile" uid="uid://yxcx65ubbrji" path="res://assets/Fonts/PirataOne-Regular.ttf" id="2_xvmy6"]
+[ext_resource type="Texture2D" uid="uid://csmqua6wb8e8" path="res://assets/Icons/pergamino_menu.png" id="3_x1oth"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ply4t"]
+texture = ExtResource("3_x1oth")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iw5vi"]
+texture = ExtResource("3_x1oth")
+texture_margin_top = 5.0
+texture_margin_bottom = 5.0
+
+[node name="Intro" type="CanvasLayer" unique_id=1828712480]
+script = ExtResource("1_xvmy6")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1643609680]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -280.5
+offset_top = -162.0
+offset_right = 280.5
+offset_bottom = 162.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_cmxud")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextLabel" type="Label" parent="." unique_id=959801976]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0.039215688, 0, 1)
+theme_override_fonts/font = ExtResource("2_xvmy6")
+text = "En la epoca medieval hubo una pandemia llamada peste negra, debes 
+encontrar en este cuarto algo que haya podido evitar la pandemia y 
+sus muertes antes de que el soldado llegue al final del cuarto, si el 
+soldado llega al final del cuarto perderas"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Ok_Button" type="Button" parent="." unique_id=1649007353]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = 128.25
+offset_right = 50.0
+offset_bottom = 171.75
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.16938418, 0.09137992, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.16862746, 0.09019608, 0, 1)
+theme_override_colors/font_hover_color = Color(0.16862746, 0.09019608, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.16862746, 0.09019608, 0, 1)
+theme_override_fonts/font = ExtResource("2_xvmy6")
+theme_override_styles/normal = SubResource("StyleBoxTexture_ply4t")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iw5vi")
+text = "Continuar"
+
+[connection signal="pressed" from="Ok_Button" to="." method="_on_ok_button_pressed"]

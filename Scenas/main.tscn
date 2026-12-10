@@ -1,15 +1,33 @@
-[gd_scene format=4 uid="uid://db62fohp01sgs"]
+[gd_scene format=3 uid="uid://db62fohp01sgs"]
 
-[ext_resource type="Texture2D" uid="uid://8hwa72utit6g" path="res://assets/Sprites/09_Tiles/trim_baseboard.png" id="1_fk4jv"]
 [ext_resource type="PackedScene" uid="uid://ew0iiy1uwaho" path="res://Scenas/soldado.tscn" id="1_iqmaj"]
 [ext_resource type="Script" uid="uid://dv75y1vlv7or0" path="res://Scripts/main.gd" id="1_xdxvy"]
+[ext_resource type="PackedScene" uid="uid://mcmaw705brp1" path="res://Scenas/room.tscn" id="2_af5hs"]
+[ext_resource type="AudioStream" uid="uid://bs2e026a2jbex" path="res://assets/Sounds/kulakovka-epic-medieval-614879.mp3.mpeg.wav" id="3_iw5vi"]
+[ext_resource type="PackedScene" uid="uid://b3grlum73wheu" path="res://Scenas/intro.tscn" id="3_k15po"]
 [ext_resource type="PackedScene" uid="uid://ddxhfi18flnwi" path="res://Scenas/llegada_soldado.tscn" id="3_x7wak"]
 [ext_resource type="PackedScene" uid="uid://bucctxm1hlp4b" path="res://Scenas/objetos.tscn" id="4_tjd2l"]
-[ext_resource type="Texture2D" uid="uid://cv4emecysiebt" path="res://assets/Sprites/01_Furniture/chair_oak.png" id="6_sley6"]
+[ext_resource type="AudioStream" uid="uid://c30htpeow8mh6" path="res://assets/Sounds/introduccion.mp3.mpeg.wav" id="5_iw5vi"]
+[ext_resource type="Texture2D" uid="uid://bba2xtaeeqh35" path="res://assets/06_Potions_Books/potion_round_red.png" id="7_af5hs"]
 [ext_resource type="PackedScene" uid="uid://5r6lq5cgrf5t" path="res://Scenas/zoom.tscn" id="7_gug6g"]
+[ext_resource type="PackedScene" uid="uid://cl2c4o1ecmyk3" path="res://Scenas/hud.tscn" id="9_k15po"]
+[ext_resource type="Texture2D" uid="uid://5chrb5svy8ck" path="res://assets/06_Potions_Books/potion_vial_blue.png" id="12_wp5hg"]
+[ext_resource type="Texture2D" uid="uid://npfec11ycjhr" path="res://assets/02_Containers/barrel_1.png" id="13_ekhp2"]
+[ext_resource type="Texture2D" uid="uid://cjo2g8dejk8o8" path="res://assets/03_Lighting/candle_cream.png" id="14_fpv8x"]
+[ext_resource type="Texture2D" uid="uid://bmupbp0j4fwki" path="res://assets/03_Lighting/torch.png" id="15_ob8dp"]
+[ext_resource type="Texture2D" uid="uid://bo7endsqrh02j" path="res://assets/08_Doors_Banners/banner_1.png" id="16_hpes1"]
+[ext_resource type="Texture2D" uid="uid://cgy41xybsd7dd" path="res://assets/03_Lighting/candle_cream_anim.png" id="17_wgje5"]
+[ext_resource type="Texture2D" uid="uid://dkwx4401yylte" path="res://assets/Sprites/04_Weapons_Armor/sword_steel.png" id="18_kblau"]
+[ext_resource type="Texture2D" uid="uid://dl07a4pnowo64" path="res://assets/04_Weapons_Armor/shield_1.png" id="19_b520v"]
+[ext_resource type="Texture2D" uid="uid://m23dpkf7fv61" path="res://assets/02_Containers/chest_wood.png" id="20_w6veq"]
+[ext_resource type="Texture2D" uid="uid://cc7isiq7tam23" path="res://assets/05_Treasure/key_gold.png" id="21_dbrwf"]
+[ext_resource type="Texture2D" uid="uid://d0ei4n17s5udc" path="res://assets/08_Doors_Banners/door_1.png" id="22_g2jyj"]
+[ext_resource type="Texture2D" uid="uid://d3npiaikcwo8s" path="res://assets/Sprites/05_Treasure/coin_spin.png" id="23_dbrwf"]
+[ext_resource type="PackedScene" uid="uid://ca3gwpd6jvrmm" path="res://Scenas/message.tscn" id="24_g2jyj"]
+[ext_resource type="AudioStream" uid="uid://0adbws4ileor" path="res://assets/Sounds/medicina.mp3.mpeg.wav" id="25_m2w1d"]
 
 [sub_resource type="Animation" id="Animation_x7wak"]
-length = 0.001
+length = 20.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -20,12 +38,12 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(-288, 144)]
+"values": [Vector2(64, 439)]
 }
 
 [sub_resource type="Animation" id="Animation_tjd2l"]
 resource_name = "walk"
-length = 5.0
+length = 20.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -33,10 +51,10 @@ tracks/0/path = NodePath(".:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 5),
+"times": PackedFloat32Array(0, 20),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Vector2(-288, 144), Vector2(384, 144)]
+"values": [Vector2(64, 439), Vector2(910, 439)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_xdxvy"]
@@ -45,40 +63,148 @@ _data = {
 &"walk": SubResource("Animation_tjd2l")
 }
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_iqmaj"]
-texture = ExtResource("1_fk4jv")
-0:0/0 = 0
-0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
-1:0/0 = 0
-1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
-
-[sub_resource type="TileSet" id="TileSet_xrivr"]
-physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_iqmaj")
-
 [node name="Main" type="Node" unique_id=30320116]
 script = ExtResource("1_xdxvy")
 
+[node name="HUD" parent="." unique_id=585199727 instance=ExtResource("9_k15po")]
+visible = false
+
+[node name="Sound_menu" type="AudioStreamPlayer" parent="HUD" unique_id=1391728576]
+stream = ExtResource("3_iw5vi")
+bus = &"soun_MENU"
+
+[node name="Intro" parent="." unique_id=1828712480 instance=ExtResource("3_k15po")]
+visible = false
+
+[node name="Sound_intro" type="AudioStreamPlayer" parent="Intro" unique_id=652277476]
+stream = ExtResource("5_iw5vi")
+
+[node name="Zoom" parent="." unique_id=1823542116 instance=ExtResource("7_gug6g")]
+visible = false
+position = Vector2(483, 274)
+
+[node name="roomMedieval" parent="." unique_id=1590109469 instance=ExtResource("2_af5hs")]
+
+[node name="Camera2D" type="Camera2D" parent="roomMedieval" unique_id=1162414651]
+position = Vector2(478, 553)
+zoom = Vector2(1, 0.8)
+
 [node name="Soldado" parent="." unique_id=75972491 instance=ExtResource("1_iqmaj")]
-position = Vector2(-288, 144)
+position = Vector2(64, 439)
+scale = Vector2(3, 3)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Soldado" unique_id=2122130534]
 libraries/ = SubResource("AnimationLibrary_xdxvy")
 autoplay = &"walk"
 
-[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1615743725]
-z_index = 1
-tile_map_data = PackedByteArray("AADt/wsAAAAAAAAAAADu/wsAAAABAAAAAADv/wsAAAAAAAAAAADw/wsAAAABAAAAAADx/wsAAAAAAAAAAADy/wsAAAABAAAAAADz/wsAAAAAAAAAAAD0/wsAAAABAAAAAAD1/wsAAAAAAAAAAAD2/wsAAAABAAAAAAD3/wsAAAAAAAAAAAD4/wsAAAABAAAAAAD5/wsAAAAAAAAAAAD6/wsAAAABAAAAAAD7/wsAAAAAAAAAAAD8/wsAAAABAAAAAAD9/wsAAAAAAAAAAAD+/wsAAAABAAAAAAD//wsAAAAAAAAAAAAAAAsAAAABAAAAAAABAAsAAAAAAAAAAAACAAsAAAABAAAAAAADAAsAAAAAAAAAAAAEAAsAAAABAAAAAAAFAAsAAAAAAAAAAAAGAAsAAAABAAAAAAAHAAsAAAAAAAAAAAAIAAsAAAABAAAAAAAJAAsAAAAAAAAAAAAKAAsAAAABAAAAAAALAAsAAAAAAAAAAAAMAAsAAAABAAAAAAANAAsAAAAAAAAAAAAOAAsAAAABAAAAAAAPAAsAAAAAAAAAAAAQAAsAAAABAAAAAAARAAsAAAAAAAAAAAASAAsAAAABAAAAAAATAAsAAAAAAAAAAAAUAAsAAAABAAAAAAAVAAsAAAAAAAAAAAAWAAsAAAABAAAAAAAXAAsAAAAAAAAAAAAYAAsAAAABAAAAAAA=")
-tile_set = SubResource("TileSet_xrivr")
-
 [node name="Llegada_soldado" parent="." unique_id=1951657189 instance=ExtResource("3_x7wak")]
-position = Vector2(392, 168)
+position = Vector2(938, 449)
 
-[node name="Node" type="Node2D" parent="." unique_id=2041717306]
+[node name="Objects" type="Node2D" parent="." unique_id=2041717306]
 
-[node name="Objetos" parent="Node" unique_id=2022878674 instance=ExtResource("4_tjd2l")]
-position = Vector2(88, 88)
-id = "chair"
-textura = ExtResource("6_sley6")
+[node name="Objetos" parent="Objects" unique_id=2022878674 instance=ExtResource("4_tjd2l")]
+z_index = 1
+position = Vector2(695, 356)
+scale = Vector2(1.2, 1.2)
+id = "posion_cura"
+textura = ExtResource("7_af5hs")
 
-[node name="Zoom" parent="." unique_id=1823542116 instance=ExtResource("7_gug6g")]
+[node name="Objetos2" parent="Objects" unique_id=419849349 instance=ExtResource("4_tjd2l")]
+position = Vector2(244, 379)
+scale = Vector2(1.2, 1.2)
+id = "objeto_x"
+textura = ExtResource("12_wp5hg")
+
+[node name="Objetos3" parent="Objects" unique_id=1195910991 instance=ExtResource("4_tjd2l")]
+position = Vector2(693, 387)
+scale = Vector2(2.2, 2.2)
+id = "objeto_x"
+textura = ExtResource("13_ekhp2")
+
+[node name="Objetos4" parent="Objects" unique_id=692799683 instance=ExtResource("4_tjd2l")]
+position = Vector2(189, 375)
+scale = Vector2(1.2, 1.2)
+id = "objeto_x"
+textura = ExtResource("14_fpv8x")
+
+[node name="Objetos5" parent="Objects" unique_id=573149752 instance=ExtResource("4_tjd2l")]
+position = Vector2(166, 238.00002)
+scale = Vector2(1.2, 1.2)
+id = "objeto_x"
+textura = ExtResource("15_ob8dp")
+
+[node name="Objetos6" parent="Objects" unique_id=1381548632 instance=ExtResource("4_tjd2l")]
+position = Vector2(313, 286)
+scale = Vector2(3.2, 3.2)
+id = "objeto_x"
+textura = ExtResource("16_hpes1")
+
+[node name="Objetos7" parent="Objects" unique_id=524408672 instance=ExtResource("4_tjd2l")]
+position = Vector2(830.00006, 231)
+scale = Vector2(1.2, 1.2)
+id = "objeto_x"
+textura = ExtResource("17_wgje5")
+
+[node name="Objetos8" parent="Objects" unique_id=2064025032 instance=ExtResource("4_tjd2l")]
+position = Vector2(819, 356.99994)
+rotation = 0.7853982
+scale = Vector2(1.2, 1.2)
+id = "objeto_x"
+textura = ExtResource("18_kblau")
+
+[node name="Objetos9" parent="Objects" unique_id=2082214077 instance=ExtResource("4_tjd2l")]
+position = Vector2(848, 354.9999)
+rotation = -0.7853982
+scale = Vector2(1.2, 1.2)
+id = "objeto_x"
+textura = ExtResource("18_kblau")
+
+[node name="Objetos10" parent="Objects" unique_id=359334584 instance=ExtResource("4_tjd2l")]
+position = Vector2(834, 346)
+scale = Vector2(2, 2)
+id = "objeto_x"
+textura = ExtResource("19_b520v")
+
+[node name="Objetos11" parent="Objects" unique_id=3574186 instance=ExtResource("4_tjd2l")]
+position = Vector2(334, 388)
+scale = Vector2(2, 2)
+id = "objeto_x"
+textura = ExtResource("20_w6veq")
+
+[node name="Objetos12" parent="Objects" unique_id=1151654116 instance=ExtResource("4_tjd2l")]
+position = Vector2(331, 414)
+id = "llave"
+textura = ExtResource("21_dbrwf")
+
+[node name="Objetos13" parent="Objects" unique_id=143749037 instance=ExtResource("4_tjd2l")]
+position = Vector2(466, 351)
+scale = Vector2(4, 4)
+id = "salida"
+textura = ExtResource("22_g2jyj")
+
+[node name="Objetos14" parent="Objects" unique_id=241117437 instance=ExtResource("4_tjd2l")]
+position = Vector2(601, 241)
+scale = Vector2(2, 2)
+id = "salida"
+textura = ExtResource("15_ob8dp")
+
+[node name="Objetos15" parent="Objects" unique_id=1816181300 instance=ExtResource("4_tjd2l")]
+position = Vector2(722, 416)
+id = "objeto_x"
+textura = ExtResource("23_dbrwf")
+
+[node name="Objetos16" parent="Objects" unique_id=2115914999 instance=ExtResource("4_tjd2l")]
+position = Vector2(691, 414)
+id = "objeto_x"
+textura = ExtResource("23_dbrwf")
+
+[node name="Objetos17" parent="Objects" unique_id=544757835 instance=ExtResource("4_tjd2l")]
+position = Vector2(671, 413)
+id = "objeto_x"
+textura = ExtResource("23_dbrwf")
+
+[node name="Message" parent="." unique_id=2028247935 instance=ExtResource("24_g2jyj")]
+
+[node name="Medicina_sound" type="AudioStreamPlayer" parent="Message" unique_id=2121732858]
+stream = ExtResource("25_m2w1d")
+bus = &"sound_MEDICINA"
