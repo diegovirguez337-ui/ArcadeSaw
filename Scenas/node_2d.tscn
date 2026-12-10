@@ -1,0 +1,125 @@
+[gd_scene format=3 uid="uid://c8uul3cxyt2sl"]
+
+[ext_resource type="Texture2D" uid="uid://uqr8cqyvyshi" path="res://assets/fondo/34112bda-6f41-4fb0-8d0a-2f4e30bd4bd7.jpg" id="1_0n2sw"]
+
+[node name="Node2D" type="Node2D" unique_id=934975855]
+
+[node name="FondoMedieval" type="Sprite2D" parent="." unique_id=141118381]
+position = Vector2(475, 263)
+texture = ExtResource("1_0n2sw")
+metadata/_edit_lock_ = true
+
+[node name="colisiones" type="Node2D" parent="." unique_id=886831491]
+
+[node name="casa" type="StaticBody2D" parent="colisiones" unique_id=152808623]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="colisiones/casa" unique_id=584101893]
+position = Vector2(-1, -4)
+build_mode = 1
+polygon = PackedVector2Array(-153, -183, -157, -120, -130.56033, -105.034164, -104, -90, -2, -138, -81, -183)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="colisiones/casa" unique_id=437894881]
+position = Vector2(-138, 33)
+build_mode = 1
+polygon = PackedVector2Array(-153, -183, -188, -123, -146, -107, -104, -90, -4, -137, -81, -183)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="colisiones/casa" unique_id=526380885]
+position = Vector2(260, 139)
+build_mode = 1
+polygon = PackedVector2Array(-189, -182, -234, -82, -147, -54, -49, -62, -53, -134, -81, -183)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="colisiones/casa" unique_id=2080077536]
+position = Vector2(260, 139)
+build_mode = 1
+polygon = PackedVector2Array(418, -263, 416, -173, 461, -154, 525, -170, 523, -221, 526, -264)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="colisiones/casa" unique_id=1581886473]
+position = Vector2(711, 533)
+build_mode = 1
+polygon = PackedVector2Array(423, -287, 356, -185, 455, -125, 560, -155, 543, -221, 526, -264)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="colisiones/casa" unique_id=870159788]
+position = Vector2(711, 533)
+build_mode = 1
+polygon = PackedVector2Array(-120, -172, -187, -70, -77, -21, 29, -69, 26, -140, -24, -210)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="colisiones/casa" unique_id=118751060]
+position = Vector2(-25, 474)
+build_mode = 1
+polygon = PackedVector2Array(302, -252, 214, -180, 313, -120, 473, -168, 431, -247, 403, -290)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="colisiones/casa" unique_id=711925918]
+position = Vector2(-25, 474)
+build_mode = 1
+polygon = PackedVector2Array(598, -482, 537, -355, 643, -333, 811, -357, 754, -447, 695, -470)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D9" type="CollisionPolygon2D" parent="colisiones/casa" unique_id=615831081]
+position = Vector2(-25, 474)
+build_mode = 1
+polygon = PackedVector2Array(-161, 127, -173, 192, -67, 214, 82, 173, 83, 113, -1, 57)
+metadata/_edit_lock_ = true
+
+[node name="molino" type="StaticBody2D" parent="colisiones" unique_id=2126962917]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="colisiones/molino" unique_id=654458714]
+polygon = PackedVector2Array(245, -159, 339, -178, 420, -178, 426, -2, 350, 28, 248, 20, 248, 20)
+metadata/_edit_lock_ = true
+
+[node name="castillo" type="StaticBody2D" parent="colisiones" unique_id=790496641]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="colisiones/castillo" unique_id=1372004883]
+polygon = PackedVector2Array(12, 79, -55, 92, -170, 57, -173, 0, -65, -75, -26, -43)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="colisiones/castillo" unique_id=1455936311]
+position = Vector2(-151, 517)
+polygon = PackedVector2Array(-24, 105, -80, 131, -140, 115, -127, 16, -129, -42, -31, -55)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="colisiones/castillo" unique_id=1912270168]
+position = Vector2(1167, -86)
+polygon = PackedVector2Array(117, 79, -7, 202, -401, 99, -287, 10, -216, -102, 68, -71)
+metadata/_edit_lock_ = true
+
+[node name="otros" type="StaticBody2D" parent="colisiones" unique_id=291653285]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="colisiones/otros" unique_id=617645310]
+polygon = PackedVector2Array(-31, 176, 128, 117, 311, 187, 165, 254)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="colisiones/otros" unique_id=38464311]
+polygon = PackedVector2Array(937, 285, 935, 227, 1037, 175, 1170, 250, 1051, 314)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="colisiones/otros" unique_id=768839306]
+position = Vector2(348, 214)
+polygon = PackedVector2Array(91, 116, 158, 116, 174, 210, 80, 208)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="colisiones/otros" unique_id=223766571]
+position = Vector2(348, 214)
+polygon = PackedVector2Array(91, 116, 158, 116, 174, 210, 80, 208)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="colisiones/otros" unique_id=348336455]
+position = Vector2(348, 214)
+polygon = PackedVector2Array(279, 336, 301, 326, 541, 412, 525, 431)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="colisiones/otros" unique_id=1761374558]
+position = Vector2(348, 214)
+polygon = PackedVector2Array(578, 210, 579, 152, 818, 233, 799, 302, 783, 321)
+metadata/_edit_lock_ = true
+
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="colisiones/otros" unique_id=642338876]
+position = Vector2(494, 164)
+polygon = PackedVector2Array(341, 283, 394, 274, 432, 342, 357, 349)
+metadata/_edit_lock_ = true
