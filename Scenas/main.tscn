@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://ddxhfi18flnwi" path="res://Scenas/llegada_soldado.tscn" id="3_x7wak"]
 [ext_resource type="PackedScene" uid="uid://bucctxm1hlp4b" path="res://Scenas/objetos.tscn" id="4_tjd2l"]
 [ext_resource type="Texture2D" uid="uid://cv4emecysiebt" path="res://assets/Sprites/01_Furniture/chair_oak.png" id="6_sley6"]
+[ext_resource type="PackedScene" uid="uid://5r6lq5cgrf5t" path="res://Scenas/zoom.tscn" id="7_gug6g"]
 
 [sub_resource type="Animation" id="Animation_x7wak"]
 length = 0.001
@@ -79,3 +80,5 @@ position = Vector2(392, 168)
 position = Vector2(88, 88)
 id = "chair"
 textura = ExtResource("6_sley6")
+
+[node name="Zoom" parent="." unique_id=1823542116 instance=ExtResource("7_gug6g")]
