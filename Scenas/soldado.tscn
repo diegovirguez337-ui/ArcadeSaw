@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://ew0iiy1uwaho"]
+
+[ext_resource type="Script" uid="uid://bfeeami7onxuj" path="res://Scripts/soldado.gd" id="1_r1u2a"]
+[ext_resource type="Texture2D" uid="uid://bmt5vjw0ex18o" path="res://assets/Sprites/00_Personajes/knight_walk_spritesheet.png" id="1_yjbgq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r1u2a"]
+atlas = ExtResource("1_yjbgq")
+region = Rect2(0, 0, 48, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rb3tl"]
+atlas = ExtResource("1_yjbgq")
+region = Rect2(48, 0, 48, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_edlqy"]
+atlas = ExtResource("1_yjbgq")
+region = Rect2(96, 0, 48, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_arl80"]
+atlas = ExtResource("1_yjbgq")
+region = Rect2(144, 0, 48, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xrivr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r1u2a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rb3tl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_edlqy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_arl80")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 3.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_13qdw"]
+radius = 13.0
+height = 60.0
+
+[node name="Soldado" type="CharacterBody2D" unique_id=1253143311]
+z_index = 99
+platform_floor_layers = 4294901761
+platform_wall_layers = 1
+script = ExtResource("1_r1u2a")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=955067634]
+sprite_frames = SubResource("SpriteFrames_xrivr")
+animation = &"walk"
+autoplay = "walk"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1648310660]
+shape = SubResource("CapsuleShape2D_13qdw")
+one_way_collision = true

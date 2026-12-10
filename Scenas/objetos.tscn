@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bucctxm1hlp4b"]
+
+[ext_resource type="Script" uid="uid://sugt0a3vnfg0" path="res://Scripts/objetos.gd" id="1_3neg5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
+
+[node name="Objetos" type="Area2D" unique_id=2022878674]
+script = ExtResource("1_3neg5")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1402504966]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=897720614]
+shape = SubResource("RectangleShape2D_xrivr")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

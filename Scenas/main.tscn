@@ -1,0 +1,81 @@
+[gd_scene format=4 uid="uid://db62fohp01sgs"]
+
+[ext_resource type="Texture2D" uid="uid://8hwa72utit6g" path="res://assets/Sprites/09_Tiles/trim_baseboard.png" id="1_fk4jv"]
+[ext_resource type="PackedScene" uid="uid://ew0iiy1uwaho" path="res://Scenas/soldado.tscn" id="1_iqmaj"]
+[ext_resource type="Script" uid="uid://dv75y1vlv7or0" path="res://Scripts/main.gd" id="1_xdxvy"]
+[ext_resource type="PackedScene" uid="uid://ddxhfi18flnwi" path="res://Scenas/llegada_soldado.tscn" id="3_x7wak"]
+[ext_resource type="PackedScene" uid="uid://bucctxm1hlp4b" path="res://Scenas/objetos.tscn" id="4_tjd2l"]
+[ext_resource type="Texture2D" uid="uid://cv4emecysiebt" path="res://assets/Sprites/01_Furniture/chair_oak.png" id="6_sley6"]
+
+[sub_resource type="Animation" id="Animation_x7wak"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-288, 144)]
+}
+
+[sub_resource type="Animation" id="Animation_tjd2l"]
+resource_name = "walk"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-288, 144), Vector2(384, 144)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xdxvy"]
+_data = {
+&"RESET": SubResource("Animation_x7wak"),
+&"walk": SubResource("Animation_tjd2l")
+}
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_iqmaj"]
+texture = ExtResource("1_fk4jv")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_xrivr"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_iqmaj")
+
+[node name="Main" type="Node" unique_id=30320116]
+script = ExtResource("1_xdxvy")
+
+[node name="Soldado" parent="." unique_id=75972491 instance=ExtResource("1_iqmaj")]
+position = Vector2(-288, 144)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Soldado" unique_id=2122130534]
+libraries/ = SubResource("AnimationLibrary_xdxvy")
+autoplay = &"walk"
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1615743725]
+z_index = 1
+tile_map_data = PackedByteArray("AADt/wsAAAAAAAAAAADu/wsAAAABAAAAAADv/wsAAAAAAAAAAADw/wsAAAABAAAAAADx/wsAAAAAAAAAAADy/wsAAAABAAAAAADz/wsAAAAAAAAAAAD0/wsAAAABAAAAAAD1/wsAAAAAAAAAAAD2/wsAAAABAAAAAAD3/wsAAAAAAAAAAAD4/wsAAAABAAAAAAD5/wsAAAAAAAAAAAD6/wsAAAABAAAAAAD7/wsAAAAAAAAAAAD8/wsAAAABAAAAAAD9/wsAAAAAAAAAAAD+/wsAAAABAAAAAAD//wsAAAAAAAAAAAAAAAsAAAABAAAAAAABAAsAAAAAAAAAAAACAAsAAAABAAAAAAADAAsAAAAAAAAAAAAEAAsAAAABAAAAAAAFAAsAAAAAAAAAAAAGAAsAAAABAAAAAAAHAAsAAAAAAAAAAAAIAAsAAAABAAAAAAAJAAsAAAAAAAAAAAAKAAsAAAABAAAAAAALAAsAAAAAAAAAAAAMAAsAAAABAAAAAAANAAsAAAAAAAAAAAAOAAsAAAABAAAAAAAPAAsAAAAAAAAAAAAQAAsAAAABAAAAAAARAAsAAAAAAAAAAAASAAsAAAABAAAAAAATAAsAAAAAAAAAAAAUAAsAAAABAAAAAAAVAAsAAAAAAAAAAAAWAAsAAAABAAAAAAAXAAsAAAAAAAAAAAAYAAsAAAABAAAAAAA=")
+tile_set = SubResource("TileSet_xrivr")
+
+[node name="Llegada_soldado" parent="." unique_id=1951657189 instance=ExtResource("3_x7wak")]
+position = Vector2(392, 168)
+
+[node name="Node" type="Node2D" parent="." unique_id=2041717306]
+
+[node name="Objetos" parent="Node" unique_id=2022878674 instance=ExtResource("4_tjd2l")]
+position = Vector2(88, 88)
+id = "chair"
+textura = ExtResource("6_sley6")
