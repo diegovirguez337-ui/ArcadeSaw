@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://cl2c4o1ecmyk3"]
+
+[ext_resource type="Script" uid="uid://c4qqclcdl2lun" path="res://Scripts/hud.gd" id="1_j3oic"]
+[ext_resource type="Texture2D" uid="uid://yrhu5352cjws" path="res://assets/Sprites/Menu/Ahorcado Medieval_ Castillo bajo la luna.png" id="2_icnks"]
+[ext_resource type="FontFile" uid="uid://yxcx65ubbrji" path="res://assets/Fonts/PirataOne-Regular.ttf" id="3_s84pg"]
+[ext_resource type="Texture2D" uid="uid://csmqua6wb8e8" path="res://assets/Icons/pergamino_menu.png" id="4_082qq"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uge6t"]
+texture = ExtResource("4_082qq")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_082qq"]
+texture = ExtResource("4_082qq")
+texture_margin_left = 5.0
+texture_margin_right = 5.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_s84pg"]
+texture = ExtResource("4_082qq")
+texture_margin_left = 5.0
+texture_margin_bottom = 5.0
+
+[node name="HUD" type="CanvasLayer" unique_id=585199727]
+script = ExtResource("1_j3oic")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1805600959]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_icnks")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Play" type="Button" parent="." unique_id=932259654]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -226.0
+offset_top = -42.0
+offset_right = 116.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.12941177, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.123448305, 0.010631796, 0, 1)
+theme_override_colors/font_hover_color = Color(0.12156863, 0.011764706, 0, 1)
+theme_override_fonts/font = ExtResource("3_s84pg")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxTexture_uge6t")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_082qq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_s84pg")
+text = "Jugar"
+icon_alignment = 1
+
+[node name="Option" type="Button" parent="." unique_id=996970840]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -226.0
+offset_top = 45.0
+offset_right = 117.0
+offset_bottom = 162.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.12941177, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.123448305, 0.010631796, 0, 1)
+theme_override_colors/font_hover_color = Color(0.12156863, 0.011764706, 0, 1)
+theme_override_fonts/font = ExtResource("3_s84pg")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxTexture_uge6t")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_082qq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_s84pg")
+text = "Opciones
+"
+icon_alignment = 1
+
+[node name="Exit" type="Button" parent="." unique_id=2026167806]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -228.0
+offset_top = 138.0
+offset_right = 116.0
+offset_bottom = 242.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.12941177, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.123448305, 0.010631796, 0, 1)
+theme_override_colors/font_hover_color = Color(0.12156863, 0.011764706, 0, 1)
+theme_override_fonts/font = ExtResource("3_s84pg")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxTexture_uge6t")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_082qq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_s84pg")
+text = "Salir"
+icon_alignment = 1

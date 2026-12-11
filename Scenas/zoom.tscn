@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://5r6lq5cgrf5t"]
+
+[ext_resource type="Script" uid="uid://5chyyu6776ap" path="res://Scripts/zoom.gd" id="1_1d3jc"]
+
+[node name="Zoom" type="Node2D" unique_id=1823542116]
+metadata/_edit_group_ = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1550163498]
+script = ExtResource("1_1d3jc")

@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://evnhvj4xqrw5"]
+
+[ext_resource type="Texture2D" uid="uid://b5mkf4iax8b44" path="res://assets/Sprites/00_Personajes/players.png" id="1_cwtdp"]
+[ext_resource type="Script" uid="uid://bkn5uxhgftk38" path="res://Scripts/npc.gd" id="1_eopbx"]
+[ext_resource type="Texture2D" uid="uid://bu5yi3wqbjo5p" path="res://assets/Sprites/00_Personajes/npc.png" id="2_6bd5d"]
+[ext_resource type="FontFile" uid="uid://yxcx65ubbrji" path="res://assets/Fonts/PirataOne-Regular.ttf" id="2_gtoof"]
+[ext_resource type="Texture2D" uid="uid://db7c2xlaybpjd" path="res://assets/Icons/dialogo.png" id="2_ynqfc"]
+[ext_resource type="Shader" uid="uid://borm4ivodb2mo" path="res://Shaders/curacion_npc.gdshader" id="4_ynqfc"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_itvp7"]
+shader = ExtResource("4_ynqfc")
+shader_parameter/color_cura = Color(0.15, 1, 0.45, 1)
+shader_parameter/intensidad = 0.0
+shader_parameter/velocidad_ondas = 6.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y7v76"]
+atlas = ExtResource("2_6bd5d")
+region = Rect2(0, 0, 336, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ynqfc"]
+atlas = ExtResource("2_6bd5d")
+region = Rect2(336, 0, 336, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_67p6q"]
+atlas = ExtResource("2_6bd5d")
+region = Rect2(672, 0, 336, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pcgx1"]
+atlas = ExtResource("2_6bd5d")
+region = Rect2(1008, 0, 336, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gtoof"]
+atlas = ExtResource("1_cwtdp")
+region = Rect2(0, 384, 172, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eopbx"]
+atlas = ExtResource("1_cwtdp")
+region = Rect2(172, 384, 172, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6bd5d"]
+atlas = ExtResource("1_cwtdp")
+region = Rect2(516, 384, 172, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xrivr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y7v76")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ynqfc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_67p6q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pcgx1")
+}],
+"loop": 1,
+"name": &"curado",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gtoof")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eopbx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6bd5d")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 3.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_13qdw"]
+radius = 22.0
+height = 122.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_y7v76"]
+radius = 141.0
+height = 282.0
+
+[node name="NPC" type="StaticBody2D" unique_id=1198947752]
+script = ExtResource("1_eopbx")
+metadata/_edit_group_ = true
+
+[node name="GlobitoDialogo" type="Sprite2D" parent="." unique_id=254355010]
+z_index = 20
+position = Vector2(0, -218)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_ynqfc")
+
+[node name="Label" type="Label" parent="GlobitoDialogo" unique_id=1694818542]
+offset_left = -380.0
+offset_top = -220.0
+offset_right = 380.0
+offset_bottom = 160.0
+theme_override_colors/font_color = Color(0.09411765, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_gtoof")
+theme_override_font_sizes/font_size = 90
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1446541385]
+material = SubResource("ShaderMaterial_itvp7")
+sprite_frames = SubResource("SpriteFrames_xrivr")
+animation = &"curado"
+autoplay = "idle"
+frame_progress = 0.120629676
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=247623920]
+shape = SubResource("CapsuleShape2D_13qdw")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1865701105]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=33720424]
+shape = SubResource("CapsuleShape2D_y7v76")
+
+[node name="Label" type="Label" parent="." unique_id=2077612039]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -118.0
+offset_top = -147.0
+offset_right = 120.0
+offset_bottom = -64.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_gtoof")
+theme_override_font_sizes/font_size = 64
+text = "Presiona E"
+horizontal_alignment = 1

@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bucctxm1hlp4b"]
+
+[ext_resource type="Script" uid="uid://sugt0a3vnfg0" path="res://Scripts/objetos.gd" id="1_3neg5"]
+[ext_resource type="Shader" uid="uid://dl1t2ubxmajkf" path="res://Shaders/brillo_objeto.gdshader" id="2_mivch"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pbovw"]
+shader = ExtResource("2_mivch")
+shader_parameter/shine_color = Color(1, 0.95, 0.7, 0.85)
+shader_parameter/shine_speed = 1.8
+shader_parameter/shine_width = 0.12
+shader_parameter/pause_duration = 1.5
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7ct8v"]
+animations = []
+
+[node name="Objetos" type="Area2D" unique_id=2022878674]
+script = ExtResource("1_3neg5")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1402504966]
+texture_filter = 1
+material = SubResource("ShaderMaterial_pbovw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=897720614]
+shape = SubResource("RectangleShape2D_xrivr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=593003195]
+sprite_frames = SubResource("SpriteFrames_7ct8v")
+animation = &""
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]
