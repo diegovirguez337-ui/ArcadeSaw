@@ -6,6 +6,7 @@
 size = Vector2(97, 24)
 
 [node name="Llegada_soldado" type="Area2D" unique_id=1951657189]
+position = Vector2(0, -2)
 script = ExtResource("1_q2o63")
 metadata/_edit_group_ = true
 
@@ -14,4 +15,5 @@ position = Vector2(2.0000012, 38.5)
 rotation = -1.5707964
 shape = SubResource("RectangleShape2D_q2o63")
 
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

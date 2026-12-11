@@ -11,51 +11,39 @@
 [ext_resource type="Texture2D" uid="uid://bba2xtaeeqh35" path="res://assets/06_Potions_Books/potion_round_red.png" id="7_af5hs"]
 [ext_resource type="PackedScene" uid="uid://5r6lq5cgrf5t" path="res://Scenas/zoom.tscn" id="7_gug6g"]
 [ext_resource type="PackedScene" uid="uid://cl2c4o1ecmyk3" path="res://Scenas/hud.tscn" id="9_k15po"]
+[ext_resource type="AudioStream" uid="uid://da0hk16dqb4p1" path="res://assets/Sounds/freesound_community-crowdyayapplause25ppllong-6948.mp3.mp3" id="10_15vnd"]
 [ext_resource type="Texture2D" uid="uid://5chrb5svy8ck" path="res://assets/06_Potions_Books/potion_vial_blue.png" id="12_wp5hg"]
 [ext_resource type="Texture2D" uid="uid://npfec11ycjhr" path="res://assets/02_Containers/barrel_1.png" id="13_ekhp2"]
-[ext_resource type="Texture2D" uid="uid://cjo2g8dejk8o8" path="res://assets/03_Lighting/candle_cream.png" id="14_fpv8x"]
-[ext_resource type="Texture2D" uid="uid://bmupbp0j4fwki" path="res://assets/03_Lighting/torch.png" id="15_ob8dp"]
+[ext_resource type="Texture2D" uid="uid://5vtfptf0016e" path="res://assets/Sprites/03_Lighting/candle_cream_anim.png" id="14_15vnd"]
+[ext_resource type="Texture2D" uid="uid://cmd2rnx4md0ph" path="res://assets/01_Furniture/chair_oak.png" id="14_pan8j"]
+[ext_resource type="Texture2D" uid="uid://c7fwi51yanygs" path="res://assets/Sprites/03_Lighting/torch_anim.png" id="15_15vnd"]
 [ext_resource type="Texture2D" uid="uid://bo7endsqrh02j" path="res://assets/08_Doors_Banners/banner_1.png" id="16_hpes1"]
-[ext_resource type="Texture2D" uid="uid://cgy41xybsd7dd" path="res://assets/03_Lighting/candle_cream_anim.png" id="17_wgje5"]
-[ext_resource type="Texture2D" uid="uid://dkwx4401yylte" path="res://assets/Sprites/04_Weapons_Armor/sword_steel.png" id="18_kblau"]
-[ext_resource type="Texture2D" uid="uid://dl07a4pnowo64" path="res://assets/04_Weapons_Armor/shield_1.png" id="19_b520v"]
+[ext_resource type="Texture2D" uid="uid://bpkxshl6sr8vk" path="res://assets/04_Weapons_Armor/helmet_steel.png" id="17_15vnd"]
+[ext_resource type="Texture2D" uid="uid://br12vp1tt5ujy" path="res://assets/09_Tiles/trim_baseboard.png" id="18_b4jep"]
 [ext_resource type="Texture2D" uid="uid://m23dpkf7fv61" path="res://assets/02_Containers/chest_wood.png" id="20_w6veq"]
 [ext_resource type="Texture2D" uid="uid://cc7isiq7tam23" path="res://assets/05_Treasure/key_gold.png" id="21_dbrwf"]
 [ext_resource type="Texture2D" uid="uid://d0ei4n17s5udc" path="res://assets/08_Doors_Banners/door_1.png" id="22_g2jyj"]
 [ext_resource type="Texture2D" uid="uid://d3npiaikcwo8s" path="res://assets/Sprites/05_Treasure/coin_spin.png" id="23_dbrwf"]
 [ext_resource type="PackedScene" uid="uid://ca3gwpd6jvrmm" path="res://Scenas/message.tscn" id="24_g2jyj"]
 [ext_resource type="AudioStream" uid="uid://0adbws4ileor" path="res://assets/Sounds/medicina.mp3.mpeg.wav" id="25_m2w1d"]
+[ext_resource type="PackedScene" uid="uid://c8uul3cxyt2sl" path="res://Scenas/node_2d.tscn" id="26_45vi1"]
+[ext_resource type="Texture2D" uid="uid://c5d8qfj6kkt11" path="res://assets/02_Containers/crate_plain.png" id="26_ma1ge"]
+[ext_resource type="Texture2D" uid="uid://be8no41rvd80w" path="res://assets/Sprites/03_Lighting/candelabro.png" id="27_15vnd"]
+[ext_resource type="PackedScene" uid="uid://d1oat3ybobrje" path="res://Scenas/player.tscn" id="27_mvim4"]
+[ext_resource type="PackedScene" uid="uid://evnhvj4xqrw5" path="res://Scenas/npc.tscn" id="28_kijh5"]
+[ext_resource type="Texture2D" uid="uid://cfs0p71xa7h0u" path="res://assets/Sprites/fondos/figuras.png" id="28_pbovw"]
+[ext_resource type="VideoStream" uid="uid://bsnldxok17klw" path="res://assets/Sprites/fondos/PixVerse_V6_Image_Text_540P_Épico_y_esperanzad-_1_.ogv" id="32_15vnd"]
+[ext_resource type="FontFile" uid="uid://yxcx65ubbrji" path="res://assets/Fonts/PirataOne-Regular.ttf" id="33_pbovw"]
+[ext_resource type="Shader" uid="uid://bfnfgdy1t881j" path="res://Shaders/atmosfera_pantalla.gdshader" id="34_itvp7"]
+[ext_resource type="Shader" uid="uid://cnjtmmmm65uty" path="res://Shaders/lluvia.gdshader" id="35_y07pb"]
+[ext_resource type="PackedScene" uid="uid://da3aut1aursip" path="res://Scenas/controles_game.tscn" id="37_jirvl"]
 
 [sub_resource type="Animation" id="Animation_x7wak"]
 length = 20.0
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(64, 439)]
-}
 
 [sub_resource type="Animation" id="Animation_tjd2l"]
 resource_name = "walk"
 length = 20.0
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 20),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [Vector2(64, 439), Vector2(910, 439)]
-}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_xdxvy"]
 _data = {
@@ -63,51 +51,337 @@ _data = {
 &"walk": SubResource("Animation_tjd2l")
 }
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ct8v"]
+atlas = ExtResource("14_15vnd")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t712j"]
+atlas = ExtResource("14_15vnd")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5kesw"]
+atlas = ExtResource("14_15vnd")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rbge0"]
+atlas = ExtResource("14_15vnd")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_15vnd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ct8v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t712j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5kesw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rbge0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pbovw"]
+atlas = ExtResource("15_15vnd")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_itvp7"]
+atlas = ExtResource("15_15vnd")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y07pb"]
+atlas = ExtResource("15_15vnd")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pan8j"]
+atlas = ExtResource("15_15vnd")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jirvl"]
+atlas = ExtResource("15_15vnd")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ku58e"]
+atlas = ExtResource("15_15vnd")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3neg5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pbovw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_itvp7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y07pb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pan8j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jirvl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ku58e")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mwcho"]
+atlas = ExtResource("14_15vnd")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g42dh"]
+atlas = ExtResource("14_15vnd")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2bquw"]
+atlas = ExtResource("14_15vnd")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i8fun"]
+atlas = ExtResource("14_15vnd")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mwcho"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mwcho")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g42dh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2bquw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i8fun")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_evlny"]
+atlas = ExtResource("28_pbovw")
+region = Rect2(5.9271545, 436.09998, 273.8993, 319.90002)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pvjeb"]
+atlas = ExtResource("28_pbovw")
+region = Rect2(1022.67456, 425.72504, 321.32544, 149.3996)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b0ldl"]
+atlas = ExtResource("28_pbovw")
+region = Rect2(694.82544, 29.401001, 155.62451, 423.29895)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ma1ge"]
+atlas = ExtResource("15_15vnd")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_15vnd"]
+atlas = ExtResource("15_15vnd")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0y74m"]
+atlas = ExtResource("15_15vnd")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h8dwm"]
+atlas = ExtResource("15_15vnd")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v1w0w"]
+atlas = ExtResource("15_15vnd")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rxt1l"]
+atlas = ExtResource("15_15vnd")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pbovw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ma1ge")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_15vnd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0y74m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h8dwm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v1w0w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rxt1l")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ma1ge"]
+load_path = "res://.godot/imported/sack_tan.png-2e175214daf3d1bc8191ef6377eaf864.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v8lbh"]
+atlas = ExtResource("27_15vnd")
+region = Rect2(0, 0, 336, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_psy14"]
+atlas = ExtResource("27_15vnd")
+region = Rect2(336, 0, 336, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_417kx"]
+atlas = ExtResource("27_15vnd")
+region = Rect2(672, 0, 336, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3v62m"]
+atlas = ExtResource("27_15vnd")
+region = Rect2(1008, 0, 336, 756)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_v8lbh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v8lbh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_psy14")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_417kx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3v62m")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g4kxa"]
+atlas = ExtResource("28_pbovw")
+region = Rect2(8.949265, 0, 512.52374, 399.87405)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xrivr"]
+shader = ExtResource("34_itvp7")
+shader_parameter/vignette_intensity = 0.42
+shader_parameter/vignette_smoothness = 0.45
+shader_parameter/tint_color = Color(1, 0.92, 0.82, 1)
+shader_parameter/tint_strength = 0.12
+shader_parameter/dust_amount = 0.35
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_itvp7"]
+shader = ExtResource("35_y07pb")
+shader_parameter/cantidad_lluvia = 65.0
+shader_parameter/velocidad = 3.5
+shader_parameter/inclinacion = 0.25
+shader_parameter/largo_gota = 0.45
+shader_parameter/opacidad_lluvia = 0.45
+shader_parameter/color_lluvia = Color(0.75, 0.85, 0.95, 1)
+shader_parameter/oscuridad_ambiente = 0.22
+
 [node name="Main" type="Node" unique_id=30320116]
 script = ExtResource("1_xdxvy")
 
 [node name="HUD" parent="." unique_id=585199727 instance=ExtResource("9_k15po")]
-visible = false
 
 [node name="Sound_menu" type="AudioStreamPlayer" parent="HUD" unique_id=1391728576]
 stream = ExtResource("3_iw5vi")
 bus = &"soun_MENU"
 
 [node name="Intro" parent="." unique_id=1828712480 instance=ExtResource("3_k15po")]
-visible = false
 
 [node name="Sound_intro" type="AudioStreamPlayer" parent="Intro" unique_id=652277476]
 stream = ExtResource("5_iw5vi")
+bus = &"sound_intro"
 
 [node name="Zoom" parent="." unique_id=1823542116 instance=ExtResource("7_gug6g")]
-visible = false
-position = Vector2(483, 274)
+z_index = 1
+position = Vector2(486, 288)
 
 [node name="roomMedieval" parent="." unique_id=1590109469 instance=ExtResource("2_af5hs")]
+position = Vector2(2, -310)
 
-[node name="Camera2D" type="Camera2D" parent="roomMedieval" unique_id=1162414651]
-position = Vector2(478, 553)
-zoom = Vector2(1, 0.8)
+[node name="ExitLabel" type="Label" parent="roomMedieval" unique_id=548379768]
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 414.0
+offset_top = 531.0
+offset_right = 520.0
+offset_bottom = 614.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.09411765, 0, 0, 1)
+theme_override_fonts/font = ExtResource("33_pbovw")
+theme_override_font_sizes/font_size = 64
+text = "Salir"
+horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="Soldado" parent="." unique_id=75972491 instance=ExtResource("1_iqmaj")]
+[node name="Soldado" parent="." unique_id=75972491 node_paths=PackedStringArray("destino") instance=ExtResource("1_iqmaj")]
 position = Vector2(64, 439)
-scale = Vector2(3, 3)
+scale = Vector2(2, 2)
+collision_mask = 0
+destino = NodePath("../Llegada_soldado")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Soldado" unique_id=2122130534]
 libraries/ = SubResource("AnimationLibrary_xdxvy")
-autoplay = &"walk"
 
 [node name="Llegada_soldado" parent="." unique_id=1951657189 instance=ExtResource("3_x7wak")]
-position = Vector2(938, 449)
+position = Vector2(938, 432)
+
+[node name="Derrota_sound" type="AudioStreamPlayer" parent="Llegada_soldado" unique_id=1052521708]
+stream = ExtResource("10_15vnd")
 
 [node name="Objects" type="Node2D" parent="." unique_id=2041717306]
 
 [node name="Objetos" parent="Objects" unique_id=2022878674 instance=ExtResource("4_tjd2l")]
 z_index = 1
-position = Vector2(695, 356)
+position = Vector2(692, 372)
 scale = Vector2(1.2, 1.2)
-id = "posion_cura"
+id = "objeto_x"
 textura = ExtResource("7_af5hs")
+
+[node name="Objetos8" parent="Objects" unique_id=268936022 instance=ExtResource("4_tjd2l")]
+z_index = 1
+position = Vector2(305.00003, 403)
+scale = Vector2(0.9, 0.9)
+id = "objeto_x"
+textura = ExtResource("12_wp5hg")
+
+[node name="Objetos31" parent="Objects" unique_id=1192744060 instance=ExtResource("4_tjd2l")]
+z_index = 1
+position = Vector2(113, 447)
+rotation = 1.5707964
+scale = Vector2(2, 2)
+id = "objeto_x"
+textura = ExtResource("7_af5hs")
+
+[node name="Objetos32" parent="Objects" unique_id=525684154 instance=ExtResource("4_tjd2l")]
+z_index = 1
+position = Vector2(908.00006, 409)
+rotation = 1.5707964
+scale = Vector2(3, 3)
+id = "objeto_x"
+textura = ExtResource("14_pan8j")
 
 [node name="Objetos2" parent="Objects" unique_id=419849349 instance=ExtResource("4_tjd2l")]
 position = Vector2(244, 379)
@@ -116,8 +390,20 @@ id = "objeto_x"
 textura = ExtResource("12_wp5hg")
 
 [node name="Objetos3" parent="Objects" unique_id=1195910991 instance=ExtResource("4_tjd2l")]
-position = Vector2(693, 387)
-scale = Vector2(2.2, 2.2)
+position = Vector2(693, 394.00003)
+scale = Vector2(1.2, 1.2)
+id = "objeto_x"
+textura = ExtResource("13_ekhp2")
+
+[node name="Objetos19" parent="Objects" unique_id=855934208 instance=ExtResource("4_tjd2l")]
+position = Vector2(717, 394.00003)
+scale = Vector2(1.2, 1.2)
+id = "objeto_x"
+textura = ExtResource("13_ekhp2")
+
+[node name="Objetos20" parent="Objects" unique_id=1802228148 instance=ExtResource("4_tjd2l")]
+position = Vector2(717, 370)
+scale = Vector2(1.2, 1.2)
 id = "objeto_x"
 textura = ExtResource("13_ekhp2")
 
@@ -125,13 +411,13 @@ textura = ExtResource("13_ekhp2")
 position = Vector2(189, 375)
 scale = Vector2(1.2, 1.2)
 id = "objeto_x"
-textura = ExtResource("14_fpv8x")
+frames_animacion = SubResource("SpriteFrames_15vnd")
 
 [node name="Objetos5" parent="Objects" unique_id=573149752 instance=ExtResource("4_tjd2l")]
-position = Vector2(166, 238.00002)
-scale = Vector2(1.2, 1.2)
+position = Vector2(166, 241.00003)
+scale = Vector2(2, 2)
 id = "objeto_x"
-textura = ExtResource("15_ob8dp")
+frames_animacion = SubResource("SpriteFrames_3neg5")
 
 [node name="Objetos6" parent="Objects" unique_id=1381548632 instance=ExtResource("4_tjd2l")]
 position = Vector2(313, 286)
@@ -140,30 +426,66 @@ id = "objeto_x"
 textura = ExtResource("16_hpes1")
 
 [node name="Objetos7" parent="Objects" unique_id=524408672 instance=ExtResource("4_tjd2l")]
-position = Vector2(830.00006, 231)
+position = Vector2(848, 231)
 scale = Vector2(1.2, 1.2)
 id = "objeto_x"
-textura = ExtResource("17_wgje5")
+frames_animacion = SubResource("SpriteFrames_mwcho")
 
-[node name="Objetos8" parent="Objects" unique_id=2064025032 instance=ExtResource("4_tjd2l")]
-position = Vector2(819, 356.99994)
+[node name="Objetos26" parent="Objects" unique_id=1062178078 instance=ExtResource("4_tjd2l")]
+position = Vector2(823, 231)
+scale = Vector2(1.2, 1.2)
+id = "objeto_x"
+textura = ExtResource("7_af5hs")
+
+[node name="Objetos27" parent="Objects" unique_id=44824971 instance=ExtResource("4_tjd2l")]
+position = Vector2(802.00006, 231)
+scale = Vector2(1.2, 1.2)
+id = "objeto_x"
+textura = ExtResource("17_15vnd")
+
+[node name="Objetos33" parent="Objects" unique_id=2075181368 instance=ExtResource("4_tjd2l")]
+position = Vector2(799, 416)
 rotation = 0.7853982
 scale = Vector2(1.2, 1.2)
 id = "objeto_x"
-textura = ExtResource("18_kblau")
+textura = ExtResource("17_15vnd")
 
-[node name="Objetos9" parent="Objects" unique_id=2082214077 instance=ExtResource("4_tjd2l")]
-position = Vector2(848, 354.9999)
-rotation = -0.7853982
+[node name="Objetos34" parent="Objects" unique_id=962909949 instance=ExtResource("4_tjd2l")]
+position = Vector2(754, 406)
+rotation = 1.5707964
+scale = Vector2(0.5, 0.5)
+id = "posion_cura"
+textura = ExtResource("12_wp5hg")
+
+[node name="Objetos21" parent="Objects" unique_id=1444858571 instance=ExtResource("4_tjd2l")]
+position = Vector2(810.00006, 253)
 scale = Vector2(1.2, 1.2)
 id = "objeto_x"
-textura = ExtResource("18_kblau")
+textura = ExtResource("18_b4jep")
 
-[node name="Objetos10" parent="Objects" unique_id=359334584 instance=ExtResource("4_tjd2l")]
-position = Vector2(834, 346)
-scale = Vector2(2, 2)
+[node name="Objetos22" parent="Objects" unique_id=2035005427 instance=ExtResource("4_tjd2l")]
+position = Vector2(848.00006, 253)
+scale = Vector2(1.2, 1.2)
 id = "objeto_x"
-textura = ExtResource("19_b520v")
+textura = ExtResource("18_b4jep")
+
+[node name="Objetos9" parent="Objects" unique_id=2082214077 instance=ExtResource("4_tjd2l")]
+position = Vector2(831, 344)
+scale = Vector2(0.4, 0.4)
+id = "objeto_x"
+textura = SubResource("AtlasTexture_evlny")
+
+[node name="Objetos10" parent="Objects" unique_id=512187384 instance=ExtResource("4_tjd2l")]
+position = Vector2(190, 306)
+scale = Vector2(0.4, 0.4)
+id = "objeto_x"
+textura = SubResource("AtlasTexture_pvjeb")
+
+[node name="Objetos30" parent="Objects" unique_id=392130292 instance=ExtResource("4_tjd2l")]
+position = Vector2(63.000008, 145.00002)
+scale = Vector2(0.4, 0.4)
+id = "objeto_x"
+textura = SubResource("AtlasTexture_b0ldl")
 
 [node name="Objetos11" parent="Objects" unique_id=3574186 instance=ExtResource("4_tjd2l")]
 position = Vector2(334, 388)
@@ -185,8 +507,8 @@ textura = ExtResource("22_g2jyj")
 [node name="Objetos14" parent="Objects" unique_id=241117437 instance=ExtResource("4_tjd2l")]
 position = Vector2(601, 241)
 scale = Vector2(2, 2)
-id = "salida"
-textura = ExtResource("15_ob8dp")
+id = "objeto_x"
+frames_animacion = SubResource("SpriteFrames_pbovw")
 
 [node name="Objetos15" parent="Objects" unique_id=1816181300 instance=ExtResource("4_tjd2l")]
 position = Vector2(722, 416)
@@ -203,8 +525,177 @@ position = Vector2(671, 413)
 id = "objeto_x"
 textura = ExtResource("23_dbrwf")
 
+[node name="Objetos18" parent="Objects" unique_id=322988257 instance=ExtResource("4_tjd2l")]
+position = Vector2(142, 377)
+rotation = 3.1415927
+scale = Vector2(-1, -1)
+id = "objeto_x"
+textura = SubResource("CompressedTexture2D_ma1ge")
+
+[node name="Objetos23" parent="Objects" unique_id=1844668759 instance=ExtResource("4_tjd2l")]
+position = Vector2(27, 399)
+rotation = 3.1415927
+scale = Vector2(-2, -2)
+id = "objeto_x"
+textura = ExtResource("26_ma1ge")
+
+[node name="Objetos24" parent="Objects" unique_id=1083145769 instance=ExtResource("4_tjd2l")]
+position = Vector2(67, 399)
+rotation = 3.1415927
+scale = Vector2(-2, -2)
+id = "objeto_x"
+textura = ExtResource("26_ma1ge")
+
+[node name="Objetos25" parent="Objects" unique_id=671756317 instance=ExtResource("4_tjd2l")]
+position = Vector2(47, 359)
+rotation = 3.1415927
+scale = Vector2(-2, -2)
+id = "objeto_x"
+textura = ExtResource("26_ma1ge")
+
+[node name="Objetos28" parent="Objects" unique_id=286599182 instance=ExtResource("4_tjd2l")]
+position = Vector2(465, 104.000015)
+scale = Vector2(0.4, 0.4)
+id = "objeto_x"
+frames_animacion = SubResource("SpriteFrames_v8lbh")
+
+[node name="Objetos29" parent="Objects" unique_id=539580671 instance=ExtResource("4_tjd2l")]
+position = Vector2(685, 145.00002)
+scale = Vector2(0.4, 0.4)
+id = "objeto_x"
+textura = SubResource("AtlasTexture_g4kxa")
+
 [node name="Message" parent="." unique_id=2028247935 instance=ExtResource("24_g2jyj")]
 
 [node name="Medicina_sound" type="AudioStreamPlayer" parent="Message" unique_id=2121732858]
 stream = ExtResource("25_m2w1d")
 bus = &"sound_MEDICINA"
+
+[node name="node_2d" parent="." unique_id=934975855 instance=ExtResource("26_45vi1")]
+z_index = -1
+position = Vector2(203, 41)
+
+[node name="Npcs" type="Node2D" parent="." unique_id=1696900708]
+
+[node name="NPC" parent="Npcs" unique_id=1198947752 instance=ExtResource("28_kijh5")]
+position = Vector2(49.999996, -80.99999)
+scale = Vector2(0.4, 0.4)
+
+[node name="NPC2" parent="Npcs" unique_id=1554897508 instance=ExtResource("28_kijh5")]
+position = Vector2(1007, -46)
+scale = Vector2(0.4, 0.4)
+
+[node name="NPC3" parent="Npcs" unique_id=1086364266 instance=ExtResource("28_kijh5")]
+position = Vector2(231, 674)
+scale = Vector2(0.4, 0.4)
+
+[node name="NPC4" parent="Npcs" unique_id=1112346492 instance=ExtResource("28_kijh5")]
+position = Vector2(918, 485)
+scale = Vector2(0.4, 0.4)
+
+[node name="NPC5" parent="Npcs" unique_id=516697173 instance=ExtResource("28_kijh5")]
+position = Vector2(748.00006, 138)
+scale = Vector2(0.4, 0.4)
+
+[node name="Camera2D_escena1" type="Camera2D" parent="." unique_id=1162414651]
+position = Vector2(488, 278)
+zoom = Vector2(1, 0.95)
+
+[node name="Player" parent="." unique_id=1098883395 instance=ExtResource("27_mvim4")]
+position = Vector2(1326, 686)
+scale = Vector2(0.65, 0.65)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1914869145]
+limit_left = -126
+limit_top = -144
+limit_right = 1476
+limit_bottom = 750
+
+[node name="CapaVictoria" type="CanvasLayer" parent="." unique_id=535841806]
+layer = 10
+
+[node name="FondoNegro" type="ColorRect" parent="CapaVictoria" unique_id=301419328]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="VideoVictoria" type="VideoStreamPlayer" parent="CapaVictoria" unique_id=1446372229]
+texture_filter = 2
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -480.0
+offset_top = -270.0
+offset_right = 480.0
+offset_bottom = 270.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.72, 0.72)
+pivot_offset = Vector2(480, 270)
+stream = ExtResource("32_15vnd")
+expand = true
+
+[node name="LabelFin" type="Label" parent="CapaVictoria" unique_id=136422277]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -104.5
+offset_top = -24.5
+offset_right = 104.5
+offset_bottom = 24.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("33_pbovw")
+theme_override_font_sizes/font_size = 64
+text = "¡LA ALDEA SE HA SALVADO!
+FIN DEL JUEGO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BotonMenu" type="Button" parent="CapaVictoria" unique_id=1216059705]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -62.0
+offset_top = -31.0
+offset_right = 62.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("33_pbovw")
+theme_override_font_sizes/font_size = 24
+text = "Volver al menú"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1171375790]
+layer = 5
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1002614854]
+material = SubResource("ShaderMaterial_xrivr")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CapaLluvia" type="CanvasLayer" parent="." unique_id=1469634657]
+layer = 5
+
+[node name="ColorRect" type="ColorRect" parent="CapaLluvia" unique_id=262103437]
+material = SubResource("ShaderMaterial_itvp7")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Controles_game" parent="." unique_id=1150313334 instance=ExtResource("37_jirvl")]

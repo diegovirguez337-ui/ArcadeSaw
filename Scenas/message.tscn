@@ -3,8 +3,10 @@
 [ext_resource type="Script" uid="uid://djj4jml6fb0pd" path="res://Scripts/message.gd" id="1_aej72"]
 [ext_resource type="Texture2D" uid="uid://djvq6ye7axkna" path="res://assets/Icons/tablero_text.png" id="2_al2n6"]
 [ext_resource type="FontFile" uid="uid://yxcx65ubbrji" path="res://assets/Fonts/PirataOne-Regular.ttf" id="3_pqnjr"]
+[ext_resource type="Texture2D" uid="uid://catxdetphw7sq" path="res://assets/Sprites/09_Tiles/Plaza Medieval Bajo la Luna.png" id="4_pqnjr"]
 
 [node name="Message" type="CanvasLayer" unique_id=2028247935]
+layer = 20
 script = ExtResource("1_aej72")
 
 [node name="TextureRect2" type="TextureRect" parent="." unique_id=97729931]
@@ -40,3 +42,28 @@ theme_override_colors/font_color = Color(0.15294118, 0.09019608, 0, 1)
 theme_override_fonts/font = ExtResource("3_pqnjr")
 
 [node name="Timer" type="Timer" parent="." unique_id=1062401115]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=402540605]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_pqnjr")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Label2" type="Label" parent="TextureRect" unique_id=1701235936]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -11.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_pqnjr")
+theme_override_font_sizes/font_size = 64
+horizontal_alignment = 1
+vertical_alignment = 1
